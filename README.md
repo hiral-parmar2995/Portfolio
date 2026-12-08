@@ -1,20 +1,37 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Hiral Parmar – Developer Portfolio
 
-# Run and deploy your AI Studio app
+A personal portfolio showcasing my projects, skills, and journey as a developer.
 
-This contains everything you need to run your app locally.
+🌐 **Live Website:** [myportfolio-six-zeta-42.vercel.app](https://myportfolio-six-zeta-42.vercel.app/)
 
-View your app in AI Studio: https://ai.studio/apps/3a002970-fbed-4982-b194-558c20501e5f
+## About
+
+I'm Hiral Parmar, an MSc IT student passionate about software development, building web applications, and exploring AI/ML technologies.
+
+This portfolio highlights my work, projects, technical interests, and development journey.
+
+## Built With
+
+- React
+- TypeScript
+- Vite
+- CSS
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
+```bash
+git clone https://github.com/hiral-parmar2995/Portfolio.git
+cd Portfolio
+npm install
+npm run dev
+```
 
+## Connect With Me
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- **GitHub:** [hiral-parmar2995](https://github.com/hiral-parmar2995)
+- **LinkedIn:** [Hiral Parmar](https://www.linkedin.com/in/hiral-parmar-1582453a2/)
+- **Portfolio:** [Visit Website](https://myportfolio-six-zeta-42.vercel.app/)
+
+---
+
+*Designed and developed by Hiral Parmar.*
